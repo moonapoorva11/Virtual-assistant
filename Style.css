@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Bokor&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Outfit:wght@100..900&family=Protest+Guerrilla&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+#logo{
+width: 16vw;
+padding: 10px;
+}
+h1{
+    color: white;
+     font-family: "Merriweather", serif;
+}
+#name{
+    color: rgb(212, 43,122);
+    font-size: 45px;
+}
+#Virtual{
+    color: rgb(43, 206, 212);
+    font-size: 45px;
+}
+#voice{
+    width: 150px;
+    display: none;
+}
+#btn{
+    width: 330px;
+    height: 35px;
+    background: linear-gradient(to right,rgb(21,145,207),rgb(201,41,116));
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 2px 2px 8px rgb(21,145,207), 2px 2px 8px rgb(201,41,116);
+    border: none;
+    transition: 0.5s;
+    cursor: pointer;
+}
+#btn:hover{
+     box-shadow: 2px 2px 12px rgb(21,145,207), 2px 2px 12px rgb(201,41,116);
+     letter-spacing: 2px;
+
+}
+#btn img{
+    width: 35px;
+    height: 35px;
+   
+}
